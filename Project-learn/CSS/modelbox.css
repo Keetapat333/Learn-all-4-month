@@ -1,0 +1,16 @@
+.model {
+    width: 300px;
+    height: 200px;
+    background-color: salmon;
+    border: solid red;
+    padding-top: 200px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    margin: 2px 100px 300px;
+    /* 
+    padding: 20px;              (all)
+    padding: 20px 20px;         (t,b & r,l)
+    padding: 20px 20px 20px;    (t & r,l & b)
+    */
+}

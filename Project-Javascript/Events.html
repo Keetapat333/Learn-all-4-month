@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body id="mybody">
+    <button onclick="alert('Hello JS');">Click Me</button>
+
+    <p id="myText">Change this text.</p>
+    <button id="myBtn">Click to change text</button>
+    <button id="changeColor">Change Color</button>
+
+    <script>
+      const button = document.getElementById("myBtn");
+      const changeColorBtn = document.getElementById("changeColor");
+
+      button.addEventListener("click", function () {
+        const myText = document.getElementById("myText");
+        myText.textContent = "The text has been changed.";
+    });
+        changeColorBtn.addEventListener("mouseover", function () {
+          const mybody = document.getElementById("mybody");
+          mybody.style.backgroundColor = "blue";
+        
+      });
+
+      changeColorBtn.addEventListener("mouseout", function () {
+          const mybody = document.getElementById("mybody");
+          mybody.style.backgroundColor = "White";
+      });
+    </script>
+  </body>
+</html>

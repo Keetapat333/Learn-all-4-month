@@ -1,0 +1,14 @@
+.box {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: seagreen;
+    position: relative;
+}
+
+.box1 {
+    width: 200px;
+    height: 200px;
+    background-color: saddlebrown;
+    /* overflow: scroll; */
+    overflow: auto;
+}

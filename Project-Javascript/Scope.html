@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //Global Scope
+      var a = 10;
+      let b = 20;
+      const c = 30;
+
+      {
+        //Block Scope
+        let name = "Keetapat";
+        console.log(name);
+      }
+      // console.log(name);
+
+      //
+      function localFunc() {
+        // Local Scope
+        let nuName = "Slime";
+        console.log(nuName);
+      }
+      localFunc();
+      //
+
+      function myFunction() {
+        var firstName = "Nu";
+        let lastName = "NUnu";
+        const age = 20;
+
+        console.log(firstName); //Function Scope
+        console.log(lastName); //Function Scope
+        console.log(age); //Function Scope
+
+        console.log(a);
+        console.log(b);
+        console.log(c);
+      }
+      myFunction();
+    </script>
+  </body>
+</html>

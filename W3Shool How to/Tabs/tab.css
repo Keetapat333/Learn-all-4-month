@@ -1,0 +1,36 @@
+body {
+    font-family: Arial;
+}
+
+.tab {
+    overflow: hidden;
+    border: 1px solid #333;
+    background-color: #f1f1f1;
+}
+
+.tab button {
+    background-color: #333;
+    color: red;
+    float: left;
+    outline: none;
+    border: none;
+    padding: 20px 20px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.7s;
+}
+
+.tab button:hover {
+    background-color: rgb(0, 139, 81);
+}
+
+.tab button.active {
+    background-color: #11176b;
+}
+
+.tabcontent {
+    display:  none;
+    padding: 6px 12px;
+    border: 1px solid #333;
+    border-top: none;
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Full Page tabs</title>
+    <link rel="stylesheet" href="Full Page tabs.css" />
+  </head>
+  <body>
+    <button
+      class="tablink"
+      onclick="switchTab('Home', this, 'orange')"
+      id="defaultOpen"
+    >
+      Home
+    </button>
+    <button class="tablink" onclick="switchTab('News', this, 'blue')">
+      News
+    </button>
+    <button class="tablink" onclick="switchTab('Contact', this, 'green')">
+      Contact
+    </button>
+    <button class="tablink" onclick="switchTab('About', this, 'red')">
+      About
+    </button>
+
+    <!-- Content -->
+    <div class="tabcontent" id="Home">
+      <h2>Home</h2>
+      <p>
+        Home is where the heart is.. Lorem, ipsum dolor sit amet consectetur
+        adipisicing elit. Perferendis, repudiandae illum sit quae beatae eos
+        numquam reiciendis, quis cupiditate eligendi non aperiam earum aut ea
+        nobis quas adipisci sed. Voluptas!
+      </p>
+    </div>
+
+    <div class="tabcontent" id="News">
+      <h2>News</h2>
+      <p>
+        Some news this fine day! Lorem ipsum dolor sit amet consectetur,
+        adipisicing elit. Voluptas quo voluptatibus sunt nihil ab, possimus sed
+        porro laboriosam autem veniam laudantium sequi obcaecati voluptatem
+        quidem, facilis adipisci reiciendis repellat praesentium?
+      </p>
+    </div>
+
+    <div class="tabcontent" id="Contact">
+      <h2>Contact</h2>
+      <p>
+        get in touch, or swing for a cup of coffee. Lorem ipsum dolor sit amet
+        consectetur adipisicing elit. Expedita perspiciatis esse, aliquid ut
+        repudiandae repellat dignissimos nihil quas impedit sed delectus quo.
+        Nulla amet quibusdam, laboriosam nesciunt vero corporis cum!
+      </p>
+    </div>
+
+    <div class="tabcontent" id="About">
+      <h2>About</h2>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae neque
+        accusamus quas, a laboriosam perspiciatis fugiat accusantium? Iusto
+        reiciendis fugit sunt porro eligendi! Laudantium voluptates blanditiis
+        mollitia nisi fugiat distinctio.
+      </p>
+    </div>
+
+    <script src="Full Page tabs.js"></script>
+  </body>
+</html>
