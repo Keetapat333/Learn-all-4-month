@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <div id="result" style="font-size: 30px; color: green; border: solid 1px rebeccapurple;"></div>
+
+    <script>
+
+        const score = prompt('score')
+        const result = document.getElementById("result")
+
+        if( score >= 80) {
+            result.innerHTML = "A"
+        } else if (score >= 70) {
+            result.innerHTML = "B"
+        } else if (score >= 60) {
+            result.innerHTML = "C"
+        } else if (score >= 50) {
+            result.innerHTML = "D"
+        } else if (score < 50) {
+            result.innerHTML = "F"
+        } else {
+            result.innerHTML = "Error"
+        }
+
+
+    </script>
+    
+</body>
+</html>

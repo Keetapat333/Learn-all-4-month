@@ -1,0 +1,47 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: arial;
+}
+
+.main {
+    max-width: 1000px;
+    overflow: hidden;
+    margin: auto;
+}
+
+.row {
+    max-width: 25%;
+    display: block;
+    float: left;
+
+}
+
+.column {
+    padding: 5px;
+}
+
+.content {
+    background-color: #ddd;
+    padding: 5px 5px 0 5px;
+}
+
+.content img {
+   height: 150px;
+}
+
+.mainwork {
+    width: 500px;
+}
+
+.maincontent {
+    text-align: center;
+    position: relative;
+    right: -50%;
+}
+
+.maincontent img {
+    height: 500px;
+}

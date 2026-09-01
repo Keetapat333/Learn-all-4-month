@@ -1,0 +1,35 @@
+#mySidenav a {
+    position: absolute;
+    left: -100px;
+    transition: 0.3s;
+    padding: 15px;
+    width: 100px;
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    border-radius: 5px;
+}
+
+#mySidenav a:hover {
+    left: 0;
+}
+
+#about {
+    top: 20px;
+    background-color: red;
+}
+
+#blog {
+    top: 80px;
+    background-color: green;
+}
+
+#projects {
+    top: 140px;
+    background-color: blue;
+}
+
+#contact {
+    top: 200px;
+    background-color: yellow;
+}

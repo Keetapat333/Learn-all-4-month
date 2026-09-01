@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vertical Tabs</title>
+    <link rel="stylesheet" href="Vertical Tabs.css" />
+  </head>
+  <body>
+    <h2>Vertical</h2>
+    <p>Clin on the button inside the tabbed menu</p>
+    <div class="tab">
+        <button class="tablink" onclick="openCity(event, 'London')" id="defaultOpen">London</button>
+        <button class="tablink" onclick="openCity(event, 'Paris')">Paris</button>
+        <button class="tablink" onclick="openCity(event, 'Tokyo')">Tokyo</button>
+    </div>
+    
+
+    <div id="London" class="tabcontent">
+      <h2>London</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+    </div>
+    <div id="Paris" class="tabcontent">
+      <h2>Paris</h2>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi, fuga.
+      </p>
+    </div>
+    <div id="Tokyo" class="tabcontent">
+      <h2>Tokyo</h2>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Porro
+        reprehenderit ex consequuntur odio atque facere praesentium, culpa id, a
+        amet quae aspernatur magnam mollitia?
+      </p>
+    </div>
+
+    <script src="Vertical Tabs.js"></script>
+  </body>
+</html>

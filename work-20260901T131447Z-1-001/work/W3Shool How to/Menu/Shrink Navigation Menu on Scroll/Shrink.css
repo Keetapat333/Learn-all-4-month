@@ -1,0 +1,66 @@
+* { 
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+
+#navbar {
+    background-color: rgb(255, 255, 255);
+    position:fixed;
+    width: 100%;
+    top: 0;
+    padding: 90px 10px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+#navbar a {
+    float: left;
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    line-height: 25px;
+    padding: 12px;
+    text-align: center;
+    border-radius: 6px;
+    transition: 0.2s;
+    margin: 0 5px;
+}
+
+
+
+#navbar-right {
+    float: right;
+}
+
+#navbar #logo {
+    font-size: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#navbar a:hover {
+    background-color: #b9b9b9;
+    color: black;
+}
+
+#navbar a.active {
+    background-color: green;
+    color: white;
+}
+
+@media screen and (max-width: 600px) {
+    #navbar {
+        padding: 10px 0;
+    }
+
+    #navbar a, #navbar-right {
+        float: none;
+        display: block;
+        margin-top: 5px;
+    }
+}

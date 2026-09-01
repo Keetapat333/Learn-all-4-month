@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabbed Image Gallery</title>
+    <link rel="stylesheet" href="Tab.css">
+</head>
+<body>
+
+    <div style="text-align:center">
+        <h2>Tabbed Image Gallery</h2>
+        <p>Click on the images below:</p>
+      </div>
+
+      <div class="row">
+        <div class="column">
+          <img src="https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2788680/header.jpg?t=1728529601" alt="Nature" style="width:100%" onclick="myFunction(this);">
+        </div>
+        <div class="column">
+          <img src="https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2197680/capsule_616x353.jpg?t=1728529234" alt="Snow" style="width:100%" onclick="myFunction(this);">
+        </div>
+        <div class="column">
+          <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2788690/header.jpg?t=1728529636" alt="Mountains" style="width:100%" onclick="myFunction(this);">
+        </div>
+        <div class="column">
+          <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2788700/header.jpg?t=1728529917" alt="Lights" style="width:100%" onclick="myFunction(this);">
+        </div>
+      </div>
+
+      <div class="container">
+        <span onclick="this.parentElement.style.display='none'" class="closebtn">&times;</span>
+        <img id="expandedImg" style="width:100%">
+        <div id="imgtext"></div>
+      </div>
+
+    <script src="Tab.js"></script>
+    
+</body>
+</html>

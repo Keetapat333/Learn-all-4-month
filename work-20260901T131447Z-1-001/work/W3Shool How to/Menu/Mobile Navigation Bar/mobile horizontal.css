@@ -1,0 +1,56 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: arial;
+}
+
+.mobile-content {
+    max-width: 480px;
+    margin: auto;
+    background-color: #555;
+    height: 500px;
+    color: white;
+    border-radius: 15px;
+}
+
+.topnav {
+    overflow: hidden;
+    position: relative;
+    background-color: #333;
+}
+
+.topnav #myLink {
+    display: none;
+}
+
+.topnav a {
+    text-decoration: none;
+    color: white;
+    padding: 14px 16px;
+    display: block;
+    float: left;
+    font-size: 18px;
+    text-align: center;
+}
+
+.topnav .active {
+    background-color: rgb(0, 158, 0);
+    color: black;
+}
+
+.topnav .active:hover {
+    background-color: rgb(0, 158, 0);
+    color: black;
+}
+
+.topnav .icon {
+    float: right;
+    text-align: center;
+}
+
+.topnav a:hover {
+    background-color: #a0a0a0;
+    color: black;
+}

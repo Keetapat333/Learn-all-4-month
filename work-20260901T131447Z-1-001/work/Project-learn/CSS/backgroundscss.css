@@ -1,0 +1,19 @@
+body {
+    /* background-color: brown;
+       background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYpq7LoXQi7SpjaDNsdDLVCQumrblUVnC1yw&s");
+       background-repeat: no-repeat;
+       background-size: cover;
+       background-position: center;
+       background-attachment: fixed; */
+
+    /* background: burlywood url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYpq7LoXQi7SpjaDNsdDLVCQumrblUVnC1yw&s") no-repeat center; */
+       
+    background: salmon url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYpq7LoXQi7SpjaDNsdDLVCQumrblUVnC1yw&s") no-repeat center fixed;
+}  
+
+.mybox {
+    width: 300px;
+    height: 200px;
+    background-image: url(images.jpg);
+    background-size: cover;
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h2 id="price-list"></h2>
+    <h3 id="sum"></h3>
+
+    <script>
+        let qrt = prompt("จำนวนสินค้า")
+        let price_list = document.getElementById("price-list")
+        let sum = 0
+
+        for (let i = 0; i < qrt; i++) {
+            
+            let list = prompt ("ราคาสินค้า" + i)
+            sum = sum + parseInt(list)
+            price_list.innerHTML += list + "<br>"
+            document.getElementById("sum").innerHTML = sum
+            
+        }
+    </script>
+    
+</body>
+</html> 

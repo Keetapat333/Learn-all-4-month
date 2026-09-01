@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      const langs = ["HTML", "CSS", "JS"]; // array literal
+      // 1. .push();
+      // 2. .pop();
+      // 3. .shift();
+      // 4. .unshift();
+      console.log(langs);
+      console.log(langs.length);
+      console.log(langs[0]);
+      console.log(langs[1]);
+      console.log(langs[2] = 100);
+
+        const cars = new Array ("Honda", "Toyota", "Nissan"); // array new
+        console.log(cars);
+        console.log(cars[2]);
+
+        const concatArrays = langs.concat(cars);
+        console.log(concatArrays);
+    </script>
+
+    <!-- Array Iteration -->
+    <script>
+
+      //forEach()
+      const number = [1, 2, 3, 4, 5];
+      number.forEach(function(number) {
+        console.log(number)
+      });
+      
+      // map()
+      const num = [1, 2, 3, 4, 5, 6];
+      const doubled = num.map(function(num) {
+        return num * 2;
+      })
+      console.log(doubled); 
+
+      //filter()
+      const num1 = [1, 2, 3, 4, 5];
+      const even = num1.filter(function(num1) {
+        return num1 % 2 === 0;
+      })
+      console.log(even);
+
+      //reduce()
+      const num2 = [1, 2, 3, 4, 5];
+      const sum = num2.reduce(function(total, number) {
+        console.log(total, number)
+        return total + number;
+      }, 0);
+      console.log(sum);
+
+      // some()
+      const number2 = [1, 2, 3, 4, 5];
+      const hasEvan = number2.some(function(number2) {
+        return number % 2 === 0;
+      })
+      console.log(hasEvan);
+
+      //every
+      const numberE = [1, 2, 3, 4, 5];
+      const all = numberE.every(function(numberE) {
+        return numberE > 0;
+      })
+      console.log(all)
+
+      //find()
+      const Firs = [1, 2, 3, 4, 5];
+      const firstEven = Firs.find(function(Firs) {
+        return Firs % 2 === 0;
+      })
+      console.log(firstEven);
+
+      // find Index()
+      const Firs1 = [1, 2, 3, 4, 5];
+      const firstEvenIndex = Firs1.findIndex(function(Firs1) {
+        return Firs1 % 2 === 0;
+      })
+      console.log(firstEvenIndex);
+
+
+    </script>
+
+  </body>
+</html>

@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    font-family: "Kanit", sans-serif;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --primary-color: rgb(255, 92, 92);
+    /* --text-primary: rgb(250, 250, 250); */
+    --text-color: rgb(66, 66, 66);
+    --text-color-second: rgba(66, 66, 66, 0.7);
+    --background: rgb(255, 255, 255);
+    --box-shadow: 0 5px 20px 1px rgba(0, 0, 0, 0.5);
+}
+
+[data-theme="dark"] {
+    --primary-color: orange;
+    /* --text-primary: rgb(250, 250, 250); */
+    --text-color: white;
+    --text-color-second: rgba(255, 255, 255, 0.8);
+    --background: #111;
+    --box-shadow: 0 5px 20px 1px rgba(0, 0, 0, 0.5);
+}
+
+
+
+body {
+    background-color: var(--background);
+    background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23afa1c6' fill-opacity='0.4'%3E%3Cpath d='M50 50c0-5.523 4.477-10 10-10s10 4.477 10 10-4.477 10-10 10c0 5.523-4.477 10-10 10s-10-4.477-10-10 4.477-10 10-10zM10 10c0-5.523 4.477-10 10-10s10 4.477 10 10-4.477 10-10 10c0 5.523-4.477 10-10 10S0 25.523 0 20s4.477-10 10-10zm10 8c4.418 0 8-3.582 8-8s-3.582-8-8-8-8 3.582-8 8 3.582 8 8 8zm40 40c4.418 0 8-3.582 8-8s-3.582-8-8-8-8 3.582-8 8 3.582 8 8 8z' /%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    margin: 0;
+    color: var(--text-color);
+}
+
+h1 {
+    font-size: 100px;
+    margin-bottom: 0;
+}
+
+section {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+h2 {
+    font-size: 30px;
+    color: var(--text-color-second);
+    font-weight: normal;
+}
+
+.title-group {
+    text-align: center;
+}
+
+nav {
+    position: fixed;
+    z-index: 10;
+    font-size: 24px;
+    letter-spacing: 2px; /* ระยะห่างของตัวอักษรหรือข้อความ */
+    padding: 25px;
+    background: rgb(255 255 255 / 30%);
+    width: 100vw;
+}
+
+a {
+    margin-right: 25px;
+    color: var(--primary-color);
+    text-decoration:  none;
+    border-bottom: 3px solid transparent;
+    font-weight: bold;
+}
+
+a:hover ,a:focus {
+    color: var(--text-color);
+    border-bottom: 3px solid;
+}
+
+.theme-switch-container {
+    display: flex;
+    align-items: center;
+    z-index: 100;
+    position: fixed;
+    right: 25px;
+    top: 30px;
+}
+
+.theme-switch-container span {
+    margin-right: 10px;
+    font-size: 1rem;
+}
+
+.toggle-text {
+    position: relative;
+    top: -4px;
+    right: 5px;
+    color: (var(--text-color));
+}
+
+.theme-switch {
+    display: inline-block;
+    height: 34px;
+    position: relative;
+    width: 60px;
+}
+
+.theme-switch input {
+    display: none;
+}
+
+.slider  {
+    background: #a6d400;
+    bottom: 0;
+    cursor: pointer;
+    left: 0;
+    position: absolute;
+    right: 0;
+    top: 0;
+    transition: 0;
+}
+
+.slider::before {
+    background: #fff;
+    content: "";  /* ต้องใช้ "" เพื่อสร้างข้อความเสมือน */
+    bottom: 4px;
+    height: 26px;
+    left: 4px;
+    position: absolute;
+    transition: 0.4s;
+    width: 26px;
+}
+input:checked +.slider::before{
+    transform: translateX(26px);
+    background-color: rgb(255, 0, 0);
+    opacity: 0.7;
+}
+
+.slider.round {
+    border-radius: 100px;
+}
+
+.slider::before {
+    border-radius: 50%;
+}
+
+.fa-sun {
+    font-size: 30px;
+    margin-right: 5px;
+}
+
+.fa-moon {
+    font-size: 30px;
+    margin-right: 5px;
+}
+
+.fa-phone, .fa-truck, .fa-location-dot {
+    font-size: 60px;
+    margin: 0 30px;
+    color: var(--primary-color);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.fa-phone:hover, .fa-truck:hover, .fa-location-dot:hover {
+    color: #9e00c5;
+}
+
+.project-container {
+    display: flex;
+}
+
+.image-container {
+    border: 1px solid --text-color-second;
+    border-radius: 10px;
+    box-shadow: var(--box-shadow);
+    padding: 10px 20px;
+    background: var(--background);
+    margin-right: 25px;
+    width: auto;
+}
+
+img {
+    width: 300px;
+    height: 300px;
+}

@@ -1,0 +1,26 @@
+* {
+    box-sizing: border-box;
+}
+
+.btn button {
+    background-color: green;
+    border: 1px solid gold;
+    color: white;
+    padding: 10px 24px;
+    cursor: pointer;
+    float: left;
+}
+
+.btn:after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+.btn button:not(:last-child) {
+    border-right: none;
+}
+
+.btn button:hover {
+    background-color: #3e8e41;
+}

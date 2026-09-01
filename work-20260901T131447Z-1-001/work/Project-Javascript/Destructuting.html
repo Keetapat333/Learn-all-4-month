@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      const person = {
+        Firstname: "Keetapat",
+        Lastname: "Thongin",
+        age: 20,
+      };
+      let { Firstname: Fn, Lastname: Ln, country = "TH" } = person;
+      console.log(Fn, Ln, country);
+
+      const fruits = ["apple", "orange", "mango"];
+      let [fruits1, fruits2, fruits3] = fruits;
+      console.log(fruits1, fruits2, fruits3);
+
+      const numbers = [10, 20, 30, 40, 50, 60, 70, 80, 90];
+      const [num1, num2, num3, ...numrest] = numbers;
+      console.log(num1);
+      console.log(num2);
+      console.log(num3);
+      console.log(numrest);
+
+      let firstname = "Keetapat";
+      lastname = "Thongin";
+
+      [firstname, lastname] = [lastname, firstname];
+      console.log(firstname, lastname);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+.navbar {
+    overflow: hidden;
+    background-color: #333;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.navbar a {
+    text-decoration: none;
+    padding: 14px 16px;
+    color: white;
+    font-size: 18px;
+    float: left;
+    text-align: center;
+}
+
+.navbar a:hover {
+    background-color: #666;
+}
+
+.main {
+    padding: 15px;
+    margin-top: 30px;
+}
+

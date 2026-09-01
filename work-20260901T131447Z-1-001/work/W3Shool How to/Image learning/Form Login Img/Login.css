@@ -1,0 +1,57 @@
+body, html {
+    height: 100%;
+    font-family: arial;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+
+.bg-img {
+    background-image: url(https://cdn.mos.cms.futurecdn.net/ntFmJUZ8tw3ULD3tkBaAtf-1200-80.jpg);
+
+    min-height: 380px;
+
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+
+.container {
+    position: absolute;
+    right: 0;
+    margin: 20px;
+    max-width: 300px;
+    padding: 16px;
+    background-color: white;
+}
+
+input[type=text], input[type=password] {
+    width: 100%;
+    padding: 15px;
+    margin: 5px 0 22px 0;
+    border: none;
+    background-color: #f1f1f1;
+}
+
+input[type=text]:focus, input[type=password]:focus {
+    background-color:#ddd ;
+    outline: none;
+}
+
+.btn {
+    width: 100%;
+    padding: 14px 16px;
+    border: none;
+    background-color: mediumseagreen;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+.btn:hover {
+    opacity: 1;
+}

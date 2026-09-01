@@ -1,0 +1,55 @@
+* {
+    font-family: Arial;
+    box-sizing: border-box;
+}
+
+.sidebar {
+    height: 100%;
+    width: 0;
+    background-color: #111;
+    overflow: hidden;
+    position: fixed;
+    z-index: 1;
+    top:0;
+    left: 0;
+    padding-top: 60px;
+    transition: 0.3s;
+
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: white;
+    padding: 8px 8px 8px 20px;
+    display: block;
+    font-size: 30px;
+}
+
+.sidebar a:hover {
+    color: rgb(100, 104, 104);
+}
+
+.sidebar .closebtn {
+    position: absolute;
+    top: 0;
+    right: 20px;
+    font-size: 36px;
+}
+
+.openbtn {
+    background-color: #333;
+    border: none;
+    color: white;
+    font-size: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.openbtn:hover {
+    background-color: #222;
+}
+
+#main {
+    transition: 0.3s;
+    padding: 16px 20px;
+}

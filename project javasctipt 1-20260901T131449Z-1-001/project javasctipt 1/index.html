@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        console.log(2 * 9)
+
+        let t = "kee"
+
+        console.log(t)
+
+        t = "nu"
+
+        const j = 12
+
+        console.log(t)
+        console.log(`Name: ${t}, age${j}`)
+
+
+    </script>
+
+
+
+    <script>
+
+
+
+        const oxBox = [
+            ['x', 'o', 'x'],
+            ['o', 'x', 'o'],
+            ['x', 'o', 'x'],
+        ]
+
+        console.log(oxBox)
+        console.log(oxBox[0][2]) //จะได้xตรงกลาง
+
+        const listName = [
+            { name: 'Nu', age: 21 },
+            { name: 'kee', age: 31 }
+        ]
+        // เลือกได้ว่าจะเอาค่าไหน
+        const myName = listName[1]
+
+        console.log(myName)
+        console.log(myName.name, myName.age)
+
+    </script>
+
+    <script>
+
+        // const age = prompt('Please input your age')
+
+        // if (isNaN(age)) {
+        //     console.log('Error: Not a number')
+        // } else if (age < 0) {
+        //     console.log('Error: The is not nagative')
+        // } else if (age >= 0 && age <= 12) {
+        //     console.log('You are child')
+        // } else if (age >= 13 && age <= 20) {
+        //     console.log('You are teenager')
+        // } else {
+        //     console.log('You are an adult')
+        // } 
+
+        const gender = prompt('Please input your gender')
+
+        if (gender === 'male') {
+            console.log('your are a male')
+        } else if (gender === 'femal') {
+            console.log('your are a female')
+        } else {
+            console.log('Unknown gender')
+        }
+
+    </script>
+
+    <script>
+        let  i = 0
+        
+        const products = ['Computer', 'Monitot', 'Keyboard', 'Mouse', 'Console']
+
+        for (product of products) {
+            console.log(`${i+1}. ${product}`)
+            i++
+        }
+
+    </script>
+
+
+
+</body>
+
+</html>

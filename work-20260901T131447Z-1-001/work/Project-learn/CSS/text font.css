@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Parkinsans:wght@300..800&display=swap');
+
+div {
+    width: 500px;
+    height: 200px;
+    background-color: seagreen;
+    color: rgb(15, 7, 6);
+    text-align: center;
+    text-decoration-line: underline;
+    text-decoration-color: rebeccapurple;
+    text-decoration-thickness: 5px;
+    text-transform: uppercase;
+    text-indent: 50px;
+    letter-spacing: 10px;
+    word-wrap: 20px;
+    text-shadow: 2px 2px 5px red ;
+
+    font-family: "Edu AU VIC WA NT Arrows", cursive;
+    font-style: italic; 
+}
+

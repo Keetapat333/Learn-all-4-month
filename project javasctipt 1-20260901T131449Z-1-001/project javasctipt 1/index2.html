@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1 id="random1"></h1>
+    <h1 id="random2"></h1>
+    <h2>เลขที่ถูกคือ</h2>
+    <p id="result"></p>    
+
+    <script>
+        const random1 = document.getElementById("random1")
+        const random2 = document.getElementById("random2")
+
+        const lotto_number = prompt("กรอกเลข")
+        const random_number = Math.floor(Math.random() * 11)
+
+        document.getElementById("result").innerHTML = (random_number)
+        
+        if(lotto_number == random_number) {
+            random1.innerHTML = "คุณถูกรางวัล"
+        } else{
+            random2.innerHTML = "เสียใจด้วยคุณไม่ถูกรางวัลฟห"
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Light.css">
+</head>
+
+<body>
+
+    <h2 style="text-align:center">Lightbox</h2>
+
+    <div class="row">
+        <div class="column">
+            <img src="https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41558-018-0332-5/MediaObjects/41558_2018_332_Figa_HTML.png"
+                style="width: 100%;" onclick="openModal();currentSlide(1)" class="hover-shadow cursor">
+        </div>
+        <div class="column">
+            <img src="https://th-thumbnailer.cdn-si-edu.com/i1m_UgJlR3IeT8hTrwOrOC4xXP4=/fit-in/1200x0/https%3A%2F%2Ftf-cmsv2-smithsonianmag-media.s3.amazonaws.com%2Ffiler%2F43%2F0c%2F430ce021-3089-415f-bb2d-340465beed4e%2F2204449610_6a0aa9d569_o.jpg"
+                style="width:100%" onclick="openModal();currentSlide(2)" class="hover-shadow cursor">
+        </div>
+        <div class="column">
+            <img src="https://hips.hearstapps.com/hmg-prod/images/park-in-snow-globe-of-toronto-winterscapes-royalty-free-image-905079336-1542643653.jpg?crop=1.00xw:0.753xh;0,0.0978xh&resize=640:*"
+                style="width:100%" onclick="openModal();currentSlide(3)" class="hover-shadow cursor">
+        </div>
+        <div class="column">
+            <img src="https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL1doeS1pcy1zbm93LXdoaXRlLTE2MDB4OTAwLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6ODI4fX19"
+                style="width:100%" onclick="openModal();currentSlide(4)" class="hover-shadow cursor">
+        </div>
+    </div>
+
+    <div id="myModal" class="modal">
+        <span class="close cursor" onclick="closeModal()">&times;</span>
+        <div class="modal-content">
+
+            <div class="mySlides">
+                <div class="numbertext">1 / 4</div>
+                <img src="https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41558-018-0332-5/MediaObjects/41558_2018_332_Figa_HTML.png"
+                    style="width:100%">
+            </div>
+
+            <div class="mySlides">
+                <div class="numbertext">2 / 4</div>
+                <img src="https://th-thumbnailer.cdn-si-edu.com/i1m_UgJlR3IeT8hTrwOrOC4xXP4=/fit-in/1200x0/https%3A%2F%2Ftf-cmsv2-smithsonianmag-media.s3.amazonaws.com%2Ffiler%2F43%2F0c%2F430ce021-3089-415f-bb2d-340465beed4e%2F2204449610_6a0aa9d569_o.jpg"
+                    style="width:100%">
+            </div>
+
+            <div class="mySlides">
+                <div class="numbertext">3 / 4</div>
+                <img src="https://hips.hearstapps.com/hmg-prod/images/park-in-snow-globe-of-toronto-winterscapes-royalty-free-image-905079336-1542643653.jpg?crop=1.00xw:0.753xh;0,0.0978xh&resize=640:"
+                    style="width:100%">
+            </div>
+
+            <div class="mySlides">
+                <div class="numbertext">4 / 4</div>
+                <img src="https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL1doeS1pcy1zbm93LXdoaXRlLTE2MDB4OTAwLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6ODI4fX19"
+                    style="width:100%">
+            </div>
+
+            <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+            <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+            <div class="caption-container">
+                <p id="caption"></p>
+            </div>
+
+            <div class="column">
+                <img class="demo cursor"
+                    src="https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41558-018-0332-5/MediaObjects/41558_2018_332_Figa_HTML.png"
+                    style="width: 100%;" onclick="currentSlide(1)" alt="Naruer and sunrise">
+            </div>
+
+            <div class="column">
+                <img class="demo cursor"
+                    src="https://th-thumbnailer.cdn-si-edu.com/i1m_UgJlR3IeT8hTrwOrOC4xXP4=/fit-in/1200x0/https%3A%2F%2Ftf-cmsv2-smithsonianmag-media.s3.amazonaws.com%2Ffiler%2F43%2F0c%2F430ce021-3089-415f-bb2d-340465beed4e%2F2204449610_6a0aa9d569_o.jpg"
+                    style="width:100%" onclick="currentSlide(2)" alt="Snow">
+            </div>
+            <div class="column">
+                <img class="demo cursor"
+                    src="https://hips.hearstapps.com/hmg-prod/images/park-in-snow-globe-of-toronto-winterscapes-royalty-free-image-905079336-1542643653.jpg?crop=1.00xw:0.753xh;0,0.0978xh&resize=640:"
+                    style="width:100%" onclick="currentSlide(3)" alt="Mountains and fjords">
+            </div>
+            <div class="column">
+                <img class="demo cursor"
+                    src="https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL1doeS1pcy1zbm93LXdoaXRlLTE2MDB4OTAwLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6ODI4fX19"
+                    style="width:100%" onclick="currentSlide(4)" alt="Northern Lights">
+            </div>
+        </div>
+    </div>
+
+
+    <script src="Light.js"></script>
+
+</body>
+
+</html>

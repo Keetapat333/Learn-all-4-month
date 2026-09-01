@@ -1,0 +1,48 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+Header {
+  background-color: salmon;
+  padding: 100px 0;
+  color: #fff;
+  text-align: center;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav {
+    background-color: #111;
+    padding: 10px;
+    text-align: center;
+  
+    a {
+      color: #fff;
+      text-decoration: none;
+      padding: 0 15px;
+    }
+  }
+
+  main {
+    background-color: grey;
+    padding: 50px;
+    margin: 10px;
+    height: 300px;
+     
+    .main2 {
+        padding: 10px 0;
+    }
+
+    .p2 {
+        color: #fff;
+        margin: 10px;
+        padding: 0px;
+
+  }
+
+
+

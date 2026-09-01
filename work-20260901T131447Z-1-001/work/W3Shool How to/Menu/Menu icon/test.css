@@ -1,0 +1,26 @@
+.Hamburger {
+    display: inline-block;
+    cursor: pointer;
+}
+
+.bar1, .bar2, .bar3 {
+    background-color: rgb(114, 16, 16);
+    padding: 3px;
+    margin: 5px 0;
+    width: 45px;
+    height: 3px;
+    transition: 0.3s;
+}
+
+.change .bar1 {
+    transform: translate(0, 14px) rotate(45deg);
+}
+
+.change .bar2 {
+    opacity: 0;
+}
+
+.change .bar3 {
+    transform: translate(0, -14px) rotate(-45deg);
+}
+    

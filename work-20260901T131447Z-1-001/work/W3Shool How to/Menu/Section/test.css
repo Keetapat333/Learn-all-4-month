@@ -1,0 +1,25 @@
+.accordion {
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+    width: 100%;
+    padding: 20px;
+    font-size: 20px;
+    text-align: left;
+    border: none;
+    outline: none;
+    transition: 0.5s;
+}
+
+.accordion:hover {
+    background-color: rgb(107, 16, 12);
+}
+
+.panel {
+    display: none;
+    overflow: hidden;
+    padding: 0px 10px;
+    background-color: antiquewhite;
+    transition: 0.2s;
+}
+

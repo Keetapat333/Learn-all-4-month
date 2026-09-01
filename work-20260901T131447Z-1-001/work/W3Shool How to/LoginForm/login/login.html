@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <h2>Modal Login Form</h2>
+
+    <button onclick="openMenulogin()" class="btnopenlogin">Login</button>
+
+    <div class="menulogin">
+
+        <form class="login" action="/action_page.php">
+            <div class="img-container">
+                <span class="closebtn" onclick="closeBtn()">&times;</span>
+                <img src="https://p5crires.cri.cn/photoworkspace/cri/contentimg/2022/10/12/2022101215312377371.jpg"
+                    alt="xing" style="width: 400px; border-radius: 45%;">
+            </div>
+
+            <div class="login-container">
+                <label for="user">UserName</label>
+                <input type="text" placeholder="Enter Username">
+
+                <label for="password">Password</label>
+                <input type="password" placeholder="Enter Password">
+            </div>
+
+            <button class="login-btn">Login</button>
+            
+
+        </form>
+
+    </div>
+
+    <script src="login.js"></script>
+
+</body>
+
+</html>

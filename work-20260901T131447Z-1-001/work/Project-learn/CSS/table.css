@@ -1,0 +1,23 @@
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table,th,td {
+    border: black 1px solid;
+}
+
+th {
+    height: 50px;
+}
+
+td {
+    height: 30px;
+    text-align: center;
+    vertical-align: top;
+    padding: 20px;
+}
+
+tr:hover {
+    background-color: brown;
+}

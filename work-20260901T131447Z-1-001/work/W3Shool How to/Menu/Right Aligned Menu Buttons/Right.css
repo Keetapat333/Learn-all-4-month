@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+.topnav {
+    overflow: hidden;
+    background-color: #333;
+}
+
+.topnav a {
+    display: block;
+    float: left;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+    color: rgb(255, 255, 255);
+    transition: 0.3s;
+}
+
+.topnav-right {
+    float: right;
+}
+
+.topnav a:hover {
+    background-color: green;
+}
+
+.topnav a.active {
+    background-color: #111;
+}

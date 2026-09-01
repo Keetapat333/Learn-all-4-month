@@ -1,0 +1,58 @@
+/* .dotted {
+  border-style: dotted;
+  border-width: 10px 2px 4px 23px;
+  border-color: salmon;
+} */
+
+.dashed {
+  border-style: dashed;
+}
+
+.solid {
+  border-style: solid;
+  border-width: 10px;
+  border-color: aquamarine;
+  border-radius: 50px;
+}
+
+.double {
+  border-style: double;
+}
+
+.groove {
+  border-style: groove;
+}
+
+.ridge {
+  border-style: ridge;
+}
+
+.inset {
+  border-style: inset;
+}
+
+.outset {
+  border-style: outset;
+}
+
+.none {
+  border-style: none;
+}
+
+.hidden {
+  border-style: hidden;
+}
+
+.mix {
+  border-style: dotted dashed solid double;
+}
+
+.dotted {
+    /* border-style: dotted; */
+    border-top: dotted salmon;
+    border-right: solid red;
+    border-bottom: inset blue;
+    border-left: groove greenyellow;
+    border-width: 10px 2px 4px 3px;
+    /* border-color: salmon; */
+  }
